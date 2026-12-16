@@ -36,7 +36,7 @@ strengths:
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://manuelsampaio.github.io/echo-404-paradox-arena/origin-reborn.html"><img src="https://raw.githubusercontent.com/ManuelSampaio/echo-404-paradox-arena/main/docs/reports/v17-r2-captures/zona-01.png" width="360" alt="ECHO//404 development gameplay capture" /></a>
+      <a href="https://manuelsampaio.github.io/echo-404-paradox-arena/origin-reborn.html"><img src="https://github.com/user-attachments/assets/9bf3872d-b8e1-472a-b2a0-62584ddcb1b1" width="360" alt="ECHO//404 live game and mission selection" /></a>
       <h3>ECHO//404 — Paradox Arena</h3>
       <p><sub>GAME DEVELOPMENT · PUBLIC</sub></p>
       <p>Original sci-fi action and puzzle game featuring temporal echoes, mission-based gameplay and progressive mechanics.</p>
