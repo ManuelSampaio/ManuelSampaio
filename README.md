@@ -44,7 +44,7 @@ strengths:
       <a href="https://github.com/ManuelSampaio/echo-404-paradox-arena"><strong>View repository →</strong></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/ManuelSampaio/sully.loc"><img src="https://github.com/user-attachments/assets/0deb7947-0c3b-4c6d-b35d-998cac9ce73e" width="360" alt="Sully.loc public welcome screen" /></a>
+      <a href="https://github.com/ManuelSampaio/sully.loc"><img src="https://github.com/user-attachments/assets/cf324abd-7002-42cb-8b5b-cdd59e317b3f" width="360" alt="Sully.loc dashboard (personal data anonymized)" /></a>
       <h3>Sully.loc</h3>
       <p><sub>WEB APPLICATION · PUBLIC</sub></p>
       <p>Mobile-first digital space for two, with messaging, check-ins, account pairing and shared experiences.</p>
