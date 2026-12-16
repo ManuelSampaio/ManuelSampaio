@@ -36,20 +36,20 @@ strengths:
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/ManuelSampaio/echo-404-paradox-arena"><img src="https://raw.githubusercontent.com/ManuelSampaio/echo-404-paradox-arena/main/docs/reports/v17-r2-captures/zona-01.png" width="360" alt="ECHO//404 development gameplay capture" /></a>
+      <a href="https://manuelsampaio.github.io/echo-404-paradox-arena/origin-reborn.html"><img src="https://raw.githubusercontent.com/ManuelSampaio/echo-404-paradox-arena/main/docs/reports/v17-r2-captures/zona-01.png" width="360" alt="ECHO//404 development gameplay capture" /></a>
       <h3>ECHO//404 — Paradox Arena</h3>
       <p><sub>GAME DEVELOPMENT · PUBLIC</sub></p>
       <p>Original sci-fi action and puzzle game featuring temporal echoes, mission-based gameplay and progressive mechanics.</p>
       <p><code>JavaScript</code> <code>Phaser</code> <code>HTML5</code></p>
-      <a href="https://github.com/ManuelSampaio/echo-404-paradox-arena"><strong>View repository →</strong></a>
+      <a href="https://manuelsampaio.github.io/echo-404-paradox-arena/origin-reborn.html"><strong>Play live →</strong></a> · <a href="https://github.com/ManuelSampaio/echo-404-paradox-arena"><strong>View repository →</strong></a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/ManuelSampaio/sully.loc"><img src="https://github.com/user-attachments/assets/cf324abd-7002-42cb-8b5b-cdd59e317b3f" width="360" alt="Sully.loc dashboard (personal data anonymized)" /></a>
+      <a href="https://manuelsampaio.github.io/sully.loc/"><img src="https://github.com/user-attachments/assets/cf324abd-7002-42cb-8b5b-cdd59e317b3f" width="360" alt="Sully.loc dashboard (personal data anonymized)" /></a>
       <h3>Sully.loc</h3>
       <p><sub>WEB APPLICATION · PUBLIC</sub></p>
       <p>Mobile-first digital space for two, with messaging, check-ins, account pairing and shared experiences.</p>
       <p><code>JavaScript</code> <code>Firebase</code> <code>PWA</code></p>
-      <a href="https://github.com/ManuelSampaio/sully.loc"><strong>View repository →</strong></a>
+      <a href="https://manuelsampaio.github.io/sully.loc/"><strong>Open app →</strong></a> · <a href="https://github.com/ManuelSampaio/sully.loc"><strong>View repository →</strong></a>
     </td>
   </tr>
 </table>
