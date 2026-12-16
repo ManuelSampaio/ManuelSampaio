@@ -94,16 +94,6 @@ Currently in development. The source code is private.
 ![QA](https://img.shields.io/badge/QA_%26_Testing-475569?style=flat-square)
 ![Documentation](https://img.shields.io/badge/Technical_Documentation-334155?style=flat-square)
 
-## 🎓 Education & professional training
-
-| Programme | Institution |
-| --- | --- |
-| Bachelor's degree in Management Informatics | Universidade Gregório Semedo |
-| CCNA v7 — in progress | Inefor Corporate |
-| IT Essentials v7 | CFTITEL |
-| Fibre optic testing and splicing | CFTITEL |
-| Microsoft Power BI — training | Data Science Academy |
-
 ## 📊 GitHub activity
 
 <div align="center">
